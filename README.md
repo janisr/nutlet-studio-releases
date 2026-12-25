@@ -22,6 +22,12 @@ You should not need this page again. The app checks for new versions on its own 
 offers them in a bar at the top of the window — you press **Lejupielādēt**, then
 **Aizvērt un atjaunināt**. Nothing downloads or installs on its own.
 
+**Studio opens without a window?** Download 0.2.23 or newer here and run it; your data stays.
+If the installer says that Nutlet Studio is running, press **OK**.
+
+**Studio atveras bez loga?** Lejupielādē šeit 0.2.23 vai jaunāku versiju un palaid to; tavi
+dati paliek. Ja instalētājs angliski pasaka, ka Nutlet Studio darbojas, nospied **OK**.
+
 ## What each release contains
 
 | File | What it is |
