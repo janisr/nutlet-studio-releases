@@ -12,15 +12,14 @@ feed, and a public feed needs a public place to live — nothing more.
 Download the latest `nutlet-studio-setup-<version>.exe` from
 [Releases](../../releases/latest) and run it.
 
-The builds are **not code-signed**, so Windows SmartScreen will warn you the first
-time. Choose **More info → Run anyway**. A signing certificate costs money and buys
-one thing: the absence of that warning.
+The installer is not code-signed yet, so Windows SmartScreen may warn you the first
+time. Choose **More info** → **Run anyway**.
 
 ## Updating
 
 You should not need this page again. The app checks for new versions on its own and
-offers them in a bar at the top of the window — you press **Lejupielādēt**, then
-**Aizvērt un atjaunināt**. Nothing downloads or installs on its own.
+downloads a new one in the background. When it is ready, a bar at the top of the window
+offers it: you press **Aizvērt un atjaunināt**. Nothing installs without that button.
 
 **Studio opens without a window?** Download 0.2.23 or newer here and run it; your data stays.
 If the installer says that Nutlet Studio is running, press **OK**.
